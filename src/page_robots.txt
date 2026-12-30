@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://finquizzy.com/sitemap.xml
